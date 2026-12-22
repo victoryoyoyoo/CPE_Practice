@@ -2,7 +2,7 @@
 
 [繁體中文](README.md)
 
-My C++ solutions to UVa Online Judge problems.
+My C++ practice on UVa Online Judge problems.
 
 `49_CPE/` covers the 49 one-star problems of CPE (a programming exam in Taiwan). 38 are done so far. Files are named `Uva_number_title.cpp`, with the same numbers as UVa.
 
